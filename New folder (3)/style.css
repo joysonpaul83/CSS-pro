@@ -1,0 +1,52 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.navi{
+    background-color: black;
+    color:white;
+}
+
+li,h1,ul{
+    display: inline;
+}
+
+ul{
+    margin-left: 60%;
+}
+a{
+    color: white;
+}
+a:hover{
+    background-color: lavender;
+    color: black;
+}
+
+video{
+    display: inline-table;
+    border-style: solid;
+    border-color: black;
+    width: 100%;
+}
+
+.img1{
+    display: inline-block;
+    margin: 50px;
+    width: 300px;
+    border-style: solid;
+    border-color: black;
+    text-align: center;
+    
+    
+}
+
+.About_Us{
+    background-color: gray;
+    color: brown;
+
+}
+
+.img1:hover{
+    background-color: black;
+}
